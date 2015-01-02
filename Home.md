@@ -1,6 +1,5 @@
-Welcome to the krepel wiki!
+# This is the krepel!
 
-
-# Tutorials
+### Tutorials
 
 * SFML: https://github.com/LaurentGomila/SFML/wiki/Tutorials
