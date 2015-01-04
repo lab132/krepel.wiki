@@ -1,4 +1,6 @@
-# Directories
+#Project Structure
+
+## Directories
 
 ~~~
 +- code                // contains all source code
@@ -13,3 +15,13 @@
   +- readme.txt        // simple read-me
 +- ???
 ~~~
+# Namespaces
+The Krepel Namespace is called `kr`
+~~~{.cpp}
+int main(int argc, const char *argv[])
+{
+    kr::String message("Hello world.");
+    KR_ASSERT(message.GetData() != nullptr, "...");
+    kr::Log("Message: %s, %d", message.GetData(), KR_COMPILETIME_MIN(1, 2));
+    return 0;
+}
