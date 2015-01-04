@@ -23,7 +23,7 @@ The Krepel Namespace is called `kr`. This is the main, global namespace and all 
 int main(int argc, const char *argv[])
 {
     kr::String message("Hello world.");
-    KR_ASSERT(message.GetData() != nullptr, "...");
+    KR_assert(message.GetData() != nullptr, "...");
     kr::Log("Message: %s, %d", message.GetData(), KR_COMPILETIME_MIN(1, 2));
     return 0;
 }
