@@ -1,5 +1,11 @@
 _Note: Code samples on this page do not represent any valid code present in the project's sources, it is all made up._
 
+# General Naming Conventions
+
+* Prefer camelCase wherever possible: `helloThisIsACamel`
+* When incorporating an abbreviation in a name, force it to be camelCase: `JsonLoader` instead of `JSONLoader`
+* Prefix names with the global namespace prefix if necessary (e.g. preprocessor #defines)
+
 # Project Structure
 
 ## Directories
@@ -18,7 +24,15 @@ _Note: Code samples on this page do not represent any valid code present in the 
 +- ???
 ~~~
 
-# Namespaces
+# Source Code
+
+All source code must reside in a subdirectory below `code/`. Any kind of source file located directly inside the `code/` folder is forbidden.
+
+## Indentation
+
+_todo_
+
+## Namespaces
 
 The Krepel Namespace is called `kr`. This is the main, global namespace and all code should reside in there.
 ~~~{.cpp}
@@ -43,7 +57,7 @@ namespace kr {}
 namespace internal {} // Should be inside `kr`
 ~~~
 
-# Preprocessor
+## Preprocessor
 
 **ALL** preprocessor #defines, _with no exceptions_, are given the prefix `KR_` and are continued with camelCase (not PascalCase).
 
@@ -51,4 +65,28 @@ namespace internal {} // Should be inside `kr`
 #define KR_emptyPublicConstructor(TheTypeName) public: TheTypeName() {}
 #define KR_versionMajor 0
 #define KR_versionMinor 1
+~~~
+
+## Variables
+
+Even though the ezEngine uses a light-weight version of the _Hungarian Notation_, we do not use it. Variable names are always in lower-camelCase.
+
+~~~{.cpp}
+void doSomething(const ezVec3& startPosition) // start is lower-case
+{
+  ezVec3 endPosition(0, 1, 0);
+  auto rayDirection = endPosition- startPosition;
+}
+~~~
+
+Use descriptive names for your variables, such as `direction` instead of `d`. 
+
+## Documentation
+
+In order to be able to generate a source code documentation later on, we are documenting stuff in header files using doxygen commands, which `///` for each line of documentation.
+
+~~~{.cpp}
+/// \brief Calculates the factorial of \a n
+/// \example factorial(5); // yields 720
+int factorial(int n);
 ~~~
