@@ -1,4 +1,4 @@
-#Project Structure
+# Project Structure
 
 ## Directories
 
@@ -15,8 +15,10 @@
   +- readme.txt        // simple read-me
 +- ???
 ~~~
+
 # Namespaces
-The Krepel Namespace is called `kr`
+
+The Krepel Namespace is called `kr`. This is the main, global namespace and all code should reside in there.
 ~~~{.cpp}
 int main(int argc, const char *argv[])
 {
@@ -25,3 +27,16 @@ int main(int argc, const char *argv[])
     kr::Log("Message: %s, %d", message.GetData(), KR_COMPILETIME_MIN(1, 2));
     return 0;
 }
+~~~
+Other namespaces may only be defined within the `kr` namespace:
+~~~{.cpp}
+// Good:
+namespace kr {
+  namespace internal {
+    struct ScopeExit { /* ... */ }; // some code that is not supposed to be used directly by the user.
+  }
+}
+// Bad:
+namespace kr {}
+namespace internal {} // Should be inside `kr`
+~~~
