@@ -40,3 +40,13 @@ namespace kr {
 namespace kr {}
 namespace internal {} // Should be inside `kr`
 ~~~
+
+# Preprocessor
+
+**ALL** preprocessor #defines, _with no exceptions_, are given the prefix `KR_` and are continued with camelCase (not PascalCase).
+
+~~~{.cpp}
+#define KR_emptyPublicConstructor(TheTypeName) public: TheTypeName() {}
+#define KR_versionMajor 0
+#define KR_versionMinor 1
+~~~
