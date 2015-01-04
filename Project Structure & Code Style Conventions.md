@@ -1,3 +1,5 @@
+_Note: Code samples on this page do not represent any valid code present in the project's sources, it is all made up._
+
 # Project Structure
 
 ## Directories
