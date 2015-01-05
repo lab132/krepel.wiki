@@ -28,10 +28,6 @@ _Note: Code samples on this page do not represent any valid code present in the 
 
 All source code must reside in a subdirectory below `code/`. Any kind of source file located directly inside the `code/` folder is forbidden.
 
-## Indentation
-
-_todo_
-
 ## Bracing & Indentation
 We are using a variant of the [Allman Style ](http://en.wikipedia.org/wiki/Indent_style#Allman_style) for indentation and bracing. In this style, every opening brace stands on a new line for itself, aligining properly with its closing couterpart. 
 Indentation is done with 2 whitespaces, not tabs. ```if```, ```while``` and ```for``` statements are allways followed by braces, even if only one statement is executed. 
@@ -53,7 +49,7 @@ concat (char *s1, char *s2)
   }
 }
 ~~~
-Braces are set 
+
 ## Namespaces
 
 The Krepel Namespace is called `kr`. This is the main, global namespace and all code should reside in there.
