@@ -7,6 +7,8 @@ _Note: Code samples on this page do not represent any valid code present in the 
 * Prefix names with the global namespace prefix if necessary (e.g. preprocessor #defines)
 
 # Project Structure
+## Supported Architectures
+Currently the project is 64 bit only. Support for 32 bit Architectures is not planned.
 
 ## Directories
 
