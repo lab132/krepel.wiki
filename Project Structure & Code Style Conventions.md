@@ -32,6 +32,28 @@ All source code must reside in a subdirectory below `code/`. Any kind of source 
 
 _todo_
 
+## Bracing & Indentation
+We are using a variant of the [Allman Style ](http://en.wikipedia.org/wiki/Indent_style#Allman_style) for indentation and bracing. In this style, every opening brace stands on a new line for itself, aligining properly with its closing couterpart. 
+Indentation is done with 2 whitespaces, not tabs. ```if```, ```while``` and ```for``` statements are allways followed by braces, even if only one statement is executed. 
+Always prefer clearity and security of code over length of code.
+
+~~~{.cpp}
+static char *
+concat (char *s1, char *s2)
+{
+  while (x == y)
+  {
+    something ();
+    somethingelse ();
+  }
+
+  if (theThing())
+  {
+    finalthing ();
+  }
+}
+~~~
+Braces are set 
 ## Namespaces
 
 The Krepel Namespace is called `kr`. This is the main, global namespace and all code should reside in there.
