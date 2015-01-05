@@ -39,13 +39,13 @@ concat (char *s1, char *s2)
 {
   while (x == y)
   {
-    something ();
-    somethingelse ();
+    something();
+    somethingelse();
   }
 
   if (theThing())
   {
-    finalthing ();
+    finalthing();
   }
 }
 ~~~
