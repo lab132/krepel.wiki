@@ -34,8 +34,8 @@ Indentation is done with 2 whitespaces, not tabs. ```if```, ```while``` and ```f
 Always prefer clearity and security of code over length of code.
 
 ~~~{.cpp}
-static char *
-concat (char *s1, char *s2)
+
+static char * concat (char *s1, char *s2)
 {
   while (x == y)
   {
