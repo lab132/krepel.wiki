@@ -51,7 +51,33 @@ static char * concat (char *s1, char *s2)
   }
 }
 ~~~
+## Preprocessor Statements
+Preprocessor statements are formatted like source code and thus indented with two whitespaces:
+ 
+~~~{.cpp}
+#ifdef WIN32
+  #ifdef KR_EXPORT
+    #define KR_API __declspec(dllexport)
+  #else
+    #define KR_API __declspec(dllimport)
+  #endif
+#else
+  #define KR_EXPORT
+#endif
+~~~
 
+## Multi-Line Macros
+Multi-line macros are formatted like normal source code but whit the trailing backslash aligned:
+~~~{.cpp}
+// 2: align backslashes in one column
+#define KR_UNIT_TEST(TheGroup, TheName)    \
+class TheGroup##TheName : public IUnitTest \
+{                                          \
+public:                                    \
+  void run() override final;               \
+};
+~~~ 
+                                        \
 ## Namespaces
 
 The Krepel Namespace is called `kr`. This is the main, global namespace and all code should reside in there.
