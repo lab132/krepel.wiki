@@ -110,3 +110,19 @@ In order to be able to generate a source code documentation later on, we are doc
 /// \example factorial(5); // yields 720
 int factorial(int n);
 ~~~
+
+# Build System
+## CMake
+### Naming
+Everything that can be named must have the `kr_` or `KR_` prefix, unless it is a temporary variable limited to the current scope. This should assure clarity of the origin of variables and the likes.
+
+Since the CMake parser is not case-sensitive, we use lower-cased words separated by underscores for callables i.e. macros or functions: `kr_log`, `kr_library`, `kr_add_source`
+
+### Logging and Errors
+For logging, use the function `kr_log`, which takes 2 arguments: verbosity and message. A higher value of verbosity means the message is less likely to be printed, controlled by the global variable `KR_VERBOSITY`, which is a cached string and can be set by the use when configuring CMake. The default value for `KR_VERBOSITY` is 0, so if you want to log a message that is always show, use `kr_log(0 "hello world")`.
+
+The logging output can be indented by calling `kr_indent_log_prefix("  ")`, which will indent the log prefix by two spaces. By default, the log prefix is set to `"[kr] "`, which allows us to quickly identity our own log messages. Note: the indentation will only last for the current scope. This behavior can be exploited to group several log messages together, similar to `EZ_LOG_BLOCK`.
+
+To report errors, that will not stop CMake entirely, use `kr_error("my error message")`. This is equivalent to regular CMake: `message(SEND_ERROR "my error message")`.
+
+To abort CMake parsing entirely, use `kr_fatal("my error message")`. This is equivalent to regular CMake `message(FATAL_ERROR "my error message")` and is used when our general config detects an unsupported platform.
