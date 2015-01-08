@@ -26,7 +26,9 @@ Currently the project is 64 bit only. Support for 32 bit Architectures is not pl
 +- ???
 ~~~
 
-# Source Code
+---
+
+# C++ Source Code
 
 All source code must reside in a subdirectory below `code/`. Any kind of source file located directly inside the `code/` folder is forbidden.
 
@@ -51,33 +53,7 @@ static char * concat (char *s1, char *s2)
   }
 }
 ~~~
-## Preprocessor Statements
-Preprocessor statements are formatted like source code and thus indented with two whitespaces:
- 
-~~~{.cpp}
-#ifdef WIN32
-  #ifdef KR_EXPORT
-    #define KR_API __declspec(dllexport)
-  #else
-    #define KR_API __declspec(dllimport)
-  #endif
-#else
-  #define KR_EXPORT
-#endif
-~~~
 
-## Multi-Line Macros
-Multi-line macros are formatted like normal source code but whit the trailing backslash aligned:
-~~~{.cpp}
-// 2: align backslashes in one column
-#define KR_UNIT_TEST(TheGroup, TheName)    \
-class TheGroup##TheName : public IUnitTest \
-{                                          \
-public:                                    \
-  void run() override final;               \
-};
-~~~ 
-                                        \
 ## Namespaces
 
 The Krepel Namespace is called `kr`. This is the main, global namespace and all code should reside in there.
@@ -103,16 +79,6 @@ namespace kr {}
 namespace internal {} // Should be inside `kr`
 ~~~
 
-## Preprocessor
-
-**ALL** preprocessor #defines, _with no exceptions_, are given the prefix `KR_` and are continued with camelCase (not PascalCase).
-
-~~~{.cpp}
-#define KR_emptyPublicConstructor(TheTypeName) public: TheTypeName() {}
-#define KR_versionMajor 0
-#define KR_versionMinor 1
-~~~
-
 ## Variables
 
 Even though the ezEngine uses a light-weight version of the _Hungarian Notation_, we do not use it. Variable names are always in lower-camelCase.
@@ -135,6 +101,47 @@ In order to be able to generate a source code documentation later on, we are doc
 /// \brief Calculates the factorial of \a n
 /// \example factorial(5); // yields 720
 int factorial(int n);
+~~~
+
+---
+
+# C/C++ Preprocessor
+
+**ALL** preprocessor #defines, _with no exceptions_, are given the prefix `KR_` and are continued with camelCase (not PascalCase).
+
+~~~{.cpp}
+#define KR_emptyPublicConstructor(TheTypeName) public: TheTypeName() {}
+#define KR_versionMajor 0
+#define KR_versionMinor 1
+~~~
+
+## Indentation
+
+Preprocessor statements are formatted like source code, thus nested statements are indented with two spaces:
+
+~~~{.cpp}
+#ifdef WIN32
+  #ifdef KR_EXPORT
+    #define KR_API __declspec(dllexport)
+  #else
+    #define KR_API __declspec(dllimport)
+  #endif
+#else
+  #define KR_EXPORT
+#endif
+~~~
+
+## Multi-Line Statements
+
+Multi-line statements are formatted like normal source code but whith the trailing backslashes aligned on the same column:
+~~~{.cpp}
+// 2: align backslashes in one column
+#define KR_UNIT_TEST(TheGroup, TheName)    \
+class TheGroup##TheName : public IUnitTest \
+{                                          \
+public:                                    \
+  void run() override final;               \
+};
 ~~~
 
 # Build System
