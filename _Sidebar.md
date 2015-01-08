@@ -2,7 +2,7 @@
 * [Brainstorming](Brainstorming)
 
 # Development
-  *  [Project Structure & Code-Style Conventions](Project-Structure-&-Code-Style-Conventions)
+  * [Project Structure & Coding Conventions](Project-Structure-&-Coding-Conventions)
   * [Tutorials](Tutorials)
 
 # Game Design
