@@ -107,12 +107,12 @@ int factorial(int n);
 
 # C/C++ Preprocessor
 
-**ALL** preprocessor #defines, _with no exceptions_, are given the prefix `KR_` and are continued with camelCase (not PascalCase).
+**ALL** preprocessor #defines, _with no exceptions_, are given the prefix `KR_` and are continued with UPPER_CASE (not camelCase or PascalCase).
 
 ~~~{.cpp}
-#define KR_emptyPublicConstructor(TheTypeName) public: TheTypeName() {}
-#define KR_versionMajor 0
-#define KR_versionMinor 1
+#define KR_EMPTY_PUBLIC_CONSTRUCTOR(TheTypeName) public: TheTypeName() {}
+#define KR_VERSION_MAJOR 0
+#define KR_VERSION_MINOR 1
 ~~~
 
 ## Indentation
