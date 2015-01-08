@@ -144,14 +144,19 @@ public:                                    \
 };
 ~~~
 
-# Build System
-## CMake
-### Naming
+# CMake
+
+* [CMake homepage](http://www.cmake.org/)
+* [CMake 2.8.12 documentation](http://www.cmake.org/cmake/help/v2.8.12/cmake.html)
+
+## Naming
+
 Everything that can be named must have the `kr_` or `KR_` prefix, unless it is a temporary variable limited to the current scope. This should assure clarity of the origin of variables and the likes.
 
 Since the CMake parser is not case-sensitive, we use lower-cased words separated by underscores for callables i.e. macros or functions: `kr_log`, `kr_library`, `kr_add_source`
 
-### Logging and Errors
+## Logging and Errors
+
 For logging, use the function `kr_log`, which takes 2 arguments: verbosity and message. A higher value of verbosity means the message is less likely to be printed, controlled by the global variable `KR_VERBOSITY`, which is a cached string and can be set by the use when configuring CMake. The default value for `KR_VERBOSITY` is 0, so if you want to log a message that is always show, use `kr_log(0 "hello world")`.
 
 The logging output can be indented by calling `kr_indent_log_prefix("  ")`, which will indent the log prefix by two spaces. By default, the log prefix is set to `"[kr] "`, which allows us to quickly identity our own log messages. Note: the indentation will only last for the current scope. This behavior can be exploited to group several log messages together, similar to `EZ_LOG_BLOCK`.
