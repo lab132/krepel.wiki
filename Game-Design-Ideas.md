@@ -1,7 +1,6 @@
 #Game Design Ideas
 ## Generally wanted
 * 2D
-* Physics
 * Multiplayer
 * Content Generation
 
@@ -22,11 +21,12 @@
   * e.g. player1 transforms into baseball bat, player2 uses him to fight off enemies
   * e.g. player1 transforms into fan, player2 transforms into paper plane, ...
   * e.g. player1 transforms into vase, player2 into flowers, to achieve better disguise values
+  * => would need gamepad support.
 * AI of monsters/enemies would be trivial -> attack on sight, react to louder sounds -> no actual cognitive AI
 
 ##Strategy Space Shooter
 * Auto generated space (Planets, Asteroids,...)
-* Choose a battle field (set marks on a map), place spaceships, fight as one of them.
+* Choose a battlefield (set marks on a map), place spaceships, fight as one of them.
   * e.g. in an asteroids belt enemies can't find you that easily, but you have to avoid collisions.
   
 * Gain resources/money from enemies to buy new ships/weapons/upgrades/...
