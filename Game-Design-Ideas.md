@@ -30,7 +30,7 @@
   * medieval, modern elements 
   * funny, humorous, not serious
     * see "Magica"
-    
+
 * Inspiration:
   * Magica (setting, story, humor)
   * Mark of the Ninja (stealth, confusion-spells ?)
