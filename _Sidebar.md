@@ -4,6 +4,7 @@
 # Development
   * [Project Structure & Coding Conventions](Project-Structure-&-Coding-Conventions)
   * [Tutorials](Tutorials)
+  * [Third Party Libraries](third-party-libs)
 
 # Game Design
   * [Game Design Ideas](Game-Design-Ideas)
