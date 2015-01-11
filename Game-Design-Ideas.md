@@ -10,10 +10,10 @@
   * but: your transformation is not perfect, you have to learn to master it. 
     * e.g. vase with glasses/mustache/bunny ears -> low disguise level in the beginning. 
     * e.g. frog can only jump once in the air, later more often
-    * plenty of easter eggs possible (e.g. cardboard box from metal gear)
+    * plenty of easter eggs possible (e.g. cardboard box from "metal gear solid" series)
 * Auto generated monsters/enemies
   * generated out of a set of body parts (head, arms (2, 4, 6), legs, tail, body, ...)
-    * see pokemon fusion
+    * see "pokemon fusion"
   * animation???
 * few or no attacks(?) -> stealth?
   * try to avoid attacks if possible
@@ -23,6 +23,18 @@
   * e.g. player1 transforms into vase, player2 into flowers, to achieve better disguise values
   * => would need gamepad support.
 * AI of monsters/enemies would be trivial -> attack on sight, react to louder sounds -> no actual cognitive AI
+* possible story:
+  * sorcerer (student) learns basics of transformation from his master (tutorial: you play the master), then needs to do stuff on his own (Coop: with other student(s)) 
+  * e.g. saving the master, saving, the princess, saving the world... whatever.
+* possible setting:
+  * medieval, modern elements 
+  * funny, humorous, not serious
+    * see "Magica"
+    
+* Inspiration:
+  * Magica (setting, story, humor)
+  * Mark of the Ninja (stealth, confusion-spells ?)
+  * Rouge Legacy (setting, humor, jump-n-run, enemies, ...)
 
 ##Strategy Space Shooter
 * Auto generated space (Planets, Asteroids,...)
