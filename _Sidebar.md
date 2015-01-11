@@ -6,3 +6,4 @@
   * [Tutorials](Tutorials)
 
 # Game Design
+  * [Game Design Ideas](Game-Design-Ideas)
