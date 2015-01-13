@@ -2,6 +2,7 @@
 * [Brainstorming](Brainstorming)
 
 # Development
+  * [Git Commit Guidelines](Git Commit Guidelines)
   * [Project Structure & Coding Conventions](Project-Structure-&-Coding-Conventions)
   * [Tutorials](Tutorials)
   * [Third Party Libraries](third-party-libs)
