@@ -29,12 +29,12 @@
 * possible setting:
   * medieval, modern elements 
   * funny, humorous, not serious
-    * see "Magica"
+    * see "Magicka"
 
 * Inspiration:
-  * Magica (setting, story, humor)
+  * Magicka (setting, story, humor)
   * Mark of the Ninja (stealth, confusion-spells ?)
-  * Rouge Legacy (setting, humor, jump-n-run, enemies, ...)
+  * Rogue Legacy (setting, humor, jump-n-run, enemies, ...)
 
 ##Strategy Space Shooter
 * Auto generated space (Planets, Asteroids,...)
