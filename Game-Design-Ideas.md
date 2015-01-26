@@ -44,3 +44,8 @@
 * Gain resources/money from enemies to buy new ships/weapons/upgrades/...
 * Multiplayer (versus) -> LAN 
   * evtl. singelplayer, but a "humanlike" AI is needed here (strategy, planing, ...) 
+
+unfinished:
+* Gamedesign skript (is halt leider deutsch)
+* from Wohlbrecht for "Praxis der Spieleentwicklung"
+http://data.wohlbrecht.de/emptyspaces_skript.pdf
