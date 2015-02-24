@@ -32,9 +32,29 @@ Currently the project is 64 bit only. Support for 32 bit Architectures is not pl
 
 All source code must reside in a subdirectory below `code/`. Any kind of source file located directly inside the `code/` folder is forbidden.
 
-## Include Guards
+## Include Directives
 
-All our target compilers support `pragma once`. There is no need for the old `#ifdef ABC #def ABC #endif` convention used in ancient C and C++. All header files should usually begin with `#pragma once`:
+They're used to include other files, typically header files (.h or .hpp).
+
+Whenever you `#include` a file that is not in the same directory as the current file, use angle brackets `<>` instead of quites `""` for the file path. See the rules for how the two different forms of `#include` behave for different compilers:
+
+* msvc: See remarks in https://msdn.microsoft.com/en-us/library/36k2cdd4.aspx
+* gcc: See 2.1 in https://gcc.gnu.org/onlinedocs/gcc-3.0.2/cpp_2.html
+* clang: Info here is a bit hidden, but it's still there in http://clang.llvm.org/docs/UsersManual.html#id23
+
+In short: The quoted form searches locally first, then in all directories specified by some `/I` or `-I` option to the compiler. Since we basically never refer to our included files in the local form, we might as well just use the angle-bracket form.
+
+**I.e. this is the recommended way:**
+~~~.cpp
+#include <krEngine/renderin/window.h> // Use this form for all regular headers.
+#include "localFile.inl"              // Use this form for special files only.
+~~~
+
+### Include Guards
+
+Include guards guard against multiple inclusions of the same file for each compilation unit (.cpp).
+
+All our target compilers support `pragma once` so we'll use that. There is no need for the old `#ifdef ABC #def ABC #endif` convention used in ancient C and C++. All header files should usually begin with `#pragma once`:
 
 ~~~.cpp
 #pragma once
