@@ -32,6 +32,19 @@ Currently the project is 64 bit only. Support for 32 bit Architectures is not pl
 
 All source code must reside in a subdirectory below `code/`. Any kind of source file located directly inside the `code/` folder is forbidden.
 
+## Include Guards
+
+All our target compilers support `pragma once`. There is no need for the old `#ifdef ABC #def ABC #endif` convention used in ancient C and C++. All header files should usually begin with `#pragma once`:
+
+~~~.cpp
+#pragma once
+
+namespace kr
+{
+  struct Something {};
+}
+~~~
+
 ## Bracing & Indentation
 We are using a variant of the [Allman Style ](http://en.wikipedia.org/wiki/Indent_style#Allman_style) for indentation and bracing. In this style, every opening brace stands on a new line for itself, aligining properly with its closing couterpart. 
 Indentation is done with 2 whitespaces, not tabs. ```if```, ```while``` and ```for``` statements are allways followed by braces, even if only one statement is executed. 
