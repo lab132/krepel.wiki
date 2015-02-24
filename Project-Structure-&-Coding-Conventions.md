@@ -45,6 +45,26 @@ namespace kr
 }
 ~~~
 
+## Prefix/Precompiled Headers
+
+We use a manually maintained prefix header located at `code/krEngine/pch.h`. Our build system uses [cotire](/sakra/cotire) which **automatically include the prefix header for every translation unit**. In project that do not use _cotire_, your translation units (the .cpp files) usually looked like this:
+
+~~~.cpp
+// Include precompiled header
+#include "krEngine/stdafx.h"
+
+// Include other headers.
+#include "krEngine/rendering/window.h"
+// ... more includes ...
+
+kr::Window::Window()
+{
+}
+// ... more code ...
+~~~
+
+In our project, this is no longer necessary! Since cotire takes care of it automatically, **never include the prefix header manually!**
+
 ## Bracing & Indentation
 We are using a variant of the [Allman Style ](http://en.wikipedia.org/wiki/Indent_style#Allman_style) for indentation and bracing. In this style, every opening brace stands on a new line for itself, aligining properly with its closing couterpart. 
 Indentation is done with 2 whitespaces, not tabs. ```if```, ```while``` and ```for``` statements are allways followed by braces, even if only one statement is executed. 
