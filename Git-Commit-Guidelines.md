@@ -20,3 +20,4 @@ Taken from https://atom.io/docs/latest/contributing#git-commit-messages:
   * :lock:`:lock:` when dealing with security
   * :arrow_up:`:arrow_up:` when upgrading dependencies
   * :arrow_down:`:arrow_down:` when downgrading dependencies
+  * :octocat:`:octocat:` when changing git related stuff (gitignore, gitattributes, hooks etc...)
