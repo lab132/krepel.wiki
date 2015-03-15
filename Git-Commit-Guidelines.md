@@ -21,3 +21,4 @@ Taken from https://atom.io/docs/latest/contributing#git-commit-messages:
   * :arrow_up:`:arrow_up:` when upgrading dependencies
   * :arrow_down:`:arrow_down:` when downgrading dependencies
   * :octocat:`:octocat:` when changing git related stuff (gitignore, gitattributes, hooks etc...)
+  * :zap:`:zap:` when doing massive changes which breaks old stuff 
